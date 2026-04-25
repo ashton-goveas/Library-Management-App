@@ -1,0 +1,16 @@
+/* Minimal reset and system font stack */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f6fbfc;
+  color: #03363b;
+}
+
+code { font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace; }
+
+* { box-sizing: border-box; }

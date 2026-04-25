@@ -1,0 +1,235 @@
+:root{
+  --bg-100: #f6fbfc;
+  --primary: #00796b;
+  --accent: #0097a7;
+  --muted: #6b8a8a;
+  --card: #ffffff;
+  --glass: rgba(255,255,255,0.85);
+}
+
+/* ================= BASE ================= */
+.dashboard-bg {
+  min-height: 100vh;
+  padding: 32px 20px;
+  background: linear-gradient(120deg, #f0fbfc, #eaf8f9);
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* ================= HEADER ================= */
+.dashboard-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-weight:700;
+  color:var(--primary);
+  background: transparent;
+  border-bottom: 1px solid #e0eeee;
+  padding-bottom: 10px;
+}
+
+/* ================= NAV ================= */
+.nav {
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+.nav-item {
+  background: transparent;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ❌ REMOVED HOVER EFFECT */
+/* ONLY SAME STYLE ALWAYS */
+.nav-item.active {
+  background: transparent;
+  color: var(--primary);
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-logout {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* ================= MAIN ================= */
+.main-content {
+  flex: 1;
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 22px rgba(2,40,40,0.06);
+}
+
+/* ================= SEARCH ================= */
+.search-row {
+  display:flex;
+  gap:10px;
+  margin-bottom:14px;
+}
+
+.search-input {
+  flex:1;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #d9e9e9;
+}
+
+/* ================= FORM ================= */
+.book-form {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:14px;
+}
+
+.book-form input {
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #d9e9e9;
+}
+
+/* Search and action buttons */
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.btn-primary:hover { opacity: 0.95; }
+.btn-cancel {
+  background: #9e9e9e;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.search-row .search-input { min-width: 120px; max-width: 220px; }
+.book-form { align-items: center; }
+.book-form input { min-width: 160px; }
+
+/* Table action buttons */
+/* Given page columns */
+.given-columns {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+.given-col {
+  flex: 1;
+  background: var(--card);
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(2, 40, 40, 0.04);
+}
+.given-col h4 { margin: 0 0 10px 0; color: var(--primary); }
+.due-item { display: flex; justify-content: space-between; padding: 8px 6px; border-bottom: 1px solid #f1f7f7; }
+.due-item:last-child { border-bottom: none; }
+.badge-due { background: #ffcc00; color: #222; padding: 4px 8px; border-radius: 6px; font-weight: 700; }
+
+/* small panel on home showing due today */
+.due-panel { background: linear-gradient(90deg, #fff7e6, #fff); padding: 10px; border-radius: 8px; margin-bottom: 12px; border: 1px solid #fff0c4; }
+
+@media (max-width: 720px) {
+  .given-columns { flex-direction: column; }
+}
+.books-table td button { margin-right: 6px; padding:6px 8px; border-radius:6px; border: none; cursor:pointer; }
+.books-table td button:first-child { background: #1976d2; color:#fff }
+.books-table td button:last-child { background:#e53935; color:#fff }
+
+/* confirm button */
+.btn-confirm { background: #4caf50; color: #fff; border: none; padding:6px 10px; border-radius:6px; cursor:pointer }
+.btn-confirm:hover { opacity: 0.95 }
+
+/* ================= TABLE (FIXED PROPER GRID) ================= */
+.books-table {
+  width:100%;
+  border-collapse:collapse;
+  border:1px solid #ccc;
+}
+
+.books-table th {
+  text-align:left;
+  padding:10px;
+  background:#f2f2f2;
+  color:var(--primary);
+  border:1px solid #ccc;
+}
+
+.books-table td {
+  padding:10px;
+  border:1px solid #ccc;
+}
+
+/* ================= EMPTY ================= */
+.no-books {
+  text-align:center;
+  color:var(--muted);
+  padding:20px 0;
+}
+
+/* ================= LOGIN ================= */
+.login-bg {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--bg-100);
+}
+
+.login-card {
+  width:340px;
+  padding:20px;
+  background:var(--glass);
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(2,40,40,0.06);
+}
+
+/* ================= FOCUS ================= */
+input:focus,
+select:focus,
+textarea:focus {
+  outline:none;
+  box-shadow:0 0 0 4px rgba(0,151,167,0.08);
+  border-color:var(--accent);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 720px){
+  .dashboard-container {
+    flex-direction:column;
+    padding:0 6px;
+  }
+
+  .search-row {
+    flex-direction:column;
+  }
+
+  .book-form {
+    flex-direction:column;
+  }
+}
